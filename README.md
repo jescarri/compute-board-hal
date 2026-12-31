@@ -22,6 +22,11 @@ It is a PlatformIO library for the **Arduino** framework and also builds under
 **ESP-IDF** (the driver uses IDF `gpio_*` / `esp_sleep_*` APIs, which exist under
 both).
 
+## Blog posts
+
+- [Two hardware bugs an AI agent helped me find on my ESP32](https://jesus.identitylabs.mx/blog/compute-board-hal/): how the library was written, and the bugs it exposed.
+- [ESP32 deep sleep: from 87 µA to 21 µA with firmware alone](https://jesus.identitylabs.mx/blog/compute-board-deepsleep/): where the deep sleep rules came from, with measurements.
+
 ## Why this exists
 
 On the compute-board every peripheral is powered from a secondary rail (`VCC_AUX`)
