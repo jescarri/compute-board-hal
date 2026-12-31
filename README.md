@@ -24,8 +24,8 @@ both).
 
 ## Blog posts
 
-- [Two hardware bugs an AI agent helped me find on my ESP32](https://jesus.identitylabs.mx/blog/compute-board-hal/): how the library was written, and the bugs it exposed.
-- [ESP32 deep sleep: from 87 µA to 21 µA with firmware alone](https://jesus.identitylabs.mx/blog/compute-board-deepsleep/): where the deep sleep rules came from, with measurements.
+- [ComputeBoardHal: an ESP32 library for the compute board](https://jesus.identitylabs.mx/blog/compute-board-hal/): how the library is built, and the GPIO12 boot problems.
+- [ESP32 deep sleep: GPIO configuration and measurements](https://jesus.identitylabs.mx/blog/compute-board-deepsleep/): where the deep sleep rules came from, with measurements.
 
 ## Why this exists
 
